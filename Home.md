@@ -1,4 +1,5 @@
-## # A honfoglalo-legacy egy implementálása a Honfoglaló játéknak.\
+# Honfoglaló Legacy
+A Honfoglaló Legacy egy webes implementációja a Honfoglaló játéknak.\
 A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy)
 
 ## Dokumentáció
