@@ -15,7 +15,7 @@ tippelős
     - a kérdésre a válasz egy szám
     - mindkét játékos egy-egy számot tippel
     - amelyik közelebb van az nyert
-    - ha ugyan olyan távol vannak, akkor a gyorsaság is számít
+    - ha ugyanolyan távol vannak, akkor a gyorsaság is számít
   - beállítható időlimit
 - kérdés formátum
 ```ts
