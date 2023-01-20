@@ -1,4 +1,4 @@
-A honfoglalo-legacy egy implementálása a Honfoglaló játéknak.\
+## # A honfoglalo-legacy egy implementálása a Honfoglaló játéknak.\
 A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy)
 
 ## Dokumentáció
@@ -9,6 +9,8 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
   - feleletválasztós
     - 4 lehetőség közül választ a két csapat függetlenül egymástól egyet-egyet
     - nem számít a gyorsaság, csak a helyesség
+  - ha csak a védő válaszolt helyesen, kap 100 pontot
+  - ha a két csapatból akár az egyik is rosszul válaszolt, a körnek vége
   - ha mindkettő csapat helyesen válaszolt, akkor újabb kérdés következik (asszem ilyenkor tippelős jön, pls correct me)
 tippelős
     - a kérdésre a válasz egy szám
