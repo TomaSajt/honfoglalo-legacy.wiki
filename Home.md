@@ -9,7 +9,7 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
   - feleletválasztós
     - 4 lehetőség közül választ a két csapat függetlenül egymástól egyet-egyet
     - nem számít a gyorsaság, csak a helyesség
-  - ha mindkettő csapat helyesen válaszolt, akkor újabb kérdés következik (asszem ilyenkor tippelős jön, pls correct me)
+  - ha mindkettő csapat helyesen válaszolt, akkor tippelős kérdés következik
 tippelős
     - a kérdésre a válasz egy szám
     - mindkét csapat egy-egy számot tippel
