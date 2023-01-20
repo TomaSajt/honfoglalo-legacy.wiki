@@ -9,8 +9,6 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
   - feleletválasztós
     - 4 lehetőség közül választ a két csapat függetlenül egymástól egyet-egyet
     - nem számít a gyorsaság, csak a helyesség
-  - ha csak a védő válaszolt helyesen, kap 100 pontot
-  - ha a két csapatból akár az egyik is rosszul válaszolt, a körnek vége
   - ha mindkettő csapat helyesen válaszolt, akkor újabb kérdés következik (asszem ilyenkor tippelős jön, pls correct me)
 tippelős
     - a kérdésre a válasz egy szám
@@ -39,8 +37,10 @@ type ChoiceQuestion = {
   - honfoglaló mintájára magyarország megyéit kell elfoglalni
   - 3 csapat
 - játék menete
-  - kezdő megyék választása
-    - egy kör
+  - a várak területének kiválasztása
+    - minden játékos kiválasztja azt a vármegyét, ahonnan el szeretné kezdeni a játékot
+  - maradék vármegyék felosztása
+    - egy kör menete
       - tippelős kérdések
       - a kérdés nyertese elfoglalhat egy, az eddig elfoglalt területtel szomszédos megyét
       - ezután a 2. helyezett foglal ugyanígy
