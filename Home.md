@@ -37,8 +37,13 @@ type ChoiceQuestion = {
   - honfoglaló mintájára magyarország megyéit kell elfoglalni
   - 3 csapat
 - játék menete
-  - a várak területének kiválasztása
-    - minden játékos kiválasztja azt a vármegyét, ahonnan el szeretné kezdeni a játékot
+  - a várak területének kiválasztása (bázisterület sorsolás)
+    - minden játékos kiválasztja azt a vármegyét, ahonnan el szeretné kezdeni a játékot (itt lesz a vára)
+      - a vár 1000 pontot ér
+      - a várnak 3 tornya van, ez három életet jelent
+        - ha a támadó játékos nyer egy várat támadó körben, ledől egy torony, valamint újra feleletválasztós kérdés következik 
+        - egy vagy kettő torony ledöntéséért nem jár pont
+        - HA MINDHÁROM TORONY LEDŐLT, A VÉDŐ JÁTÉKOS MINDEN PONTJA ÉS TERÜLETE A TÁMADÓ JÁTÉKOSHOZ KERÜL
   - maradék vármegyék felosztása
     - egy kör menete
       - tippelős kérdések
