@@ -73,10 +73,5 @@ type ChoiceQuestion = {
   - a TERJESZKEDÉS során szerzett vármegyék 200 pontot érnek
   - a FELOSZTÁS során szerzett vármegyék 300 pontot érnek
   - a HÁBORÚ során szerzett területek értéke 400 pont
-
-
-
-
-egy csík (színes sáv): egy fázis
-egy 3-kör hosszú darab: egy kör
-egy kör: (Háború esetén) egy csata, más fázisokban szerintem lényegtelen az elnevezése
+- nyertes
+  - a játékot az nyeri, aki a legtöbb pontot szerzi, a második a második legtöbb pontot szerző játékos, a harmadik pedig, aki maradt
