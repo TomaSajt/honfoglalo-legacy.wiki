@@ -66,6 +66,15 @@ type ChoiceQuestion = {
         - minden még aktív játékosnak végre kell hajtania támadást egy a területével szomszédos vármegye ellen
         - ha a támadó játékos nyer, megkapja a vármegyét
       - a képernyő alján van jelölve színekkel, hogy melyik játékos következik (ez ugyanaz, mint a terjeszkedés során, tehát: pzk zkp kpz pkz zpk kzp)
+- pontozás
+  - a várak 1000 pontot érnek
+    - egy torony ledöntése nem változtat a pontokon
+    - a ledöntött torony értéke 1000 pont marad a megszerő játékos javára
+  - a TERJESZKEDÉS során szerzett vármegyék 200 pontot érnek
+  - a FELOSZTÁS során szerzett vármegyék 300 pontot érnek
+  - a HÁBORÚ során szerzett területek értéke 400 pont
+
+
 
 
 egy csík (színes sáv): egy fázis
