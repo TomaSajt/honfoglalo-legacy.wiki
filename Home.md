@@ -58,7 +58,7 @@ type ChoiceQuestion = {
     - tippelős kérdések
     - (ha van még szabad vármegye) egy kör menete
       - a kérdés nyertese elfoglalhat egy, az eddig elfoglalt területekkel szomszédos megyét
-      - ha esetleg foglaláskor nincs szomszédos szabad megye, akkor tetszőleges szabad megye foglalható
+      - ha esetleg foglaláskor nincs szomszédos szabad vármegye, akkor tetszőleges szabad megye foglalható
       - következő kör kezdődik, amíg el nem fogy a szabad vármegye
       - maximum 16 kör, átlagosan 2-6
    - HÁBORÚ
