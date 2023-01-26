@@ -69,7 +69,7 @@ type ChoiceQuestion = {
 - pontozás
   - a várak 1000 pontot érnek
     - egy torony ledöntése nem változtat a pontokon
-    - a ledöntött torony értéke 1000 pont marad a megszerő játékos javára
+    - a ledöntött torony értéke 1000 pont marad a várat elfgoglaló játékos javára
   - a TERJESZKEDÉS során szerzett vármegyék 200 pontot érnek
   - a FELOSZTÁS során szerzett vármegyék 300 pontot érnek
   - a HÁBORÚ során szerzett területek értéke 400 pont
