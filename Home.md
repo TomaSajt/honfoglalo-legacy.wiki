@@ -2,7 +2,7 @@
 A Honfoglaló Legacy egy webes implementációja a Honfoglaló játéknak.\
 A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy)
 
-## Dokumentáció
+## A játék
 
 ### játék-felállás
 - kérdés-set kiválasztható az elején
@@ -65,3 +65,9 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
 
 ### játék mentése
   - in-memory + localstorage
+
+## A kérdésszerkesztő
+- a főmenüből érhető el
+- itt lehet felvenni kérdéseket, amiket játék közben fog használni a program
+- mindkét kérdéstípus létrehozható
+- feleletválasztós kérdésnél zöld jelölőnégyzet jelöli a helyes megoldást, piros négyzetre kattintva áthelyezhető
