@@ -14,9 +14,9 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
     - a bázisvármegye értéke 1000 pont
     - a bázisvármegyén egy vár található, ennek 3 tornya van, ez három életet jelent
       - sorrend: pzk (piros zöld kék)
-      - ! ha a támadó játékos ezt támadja és nyer egy várat támadó körben, ledől egy torony, valamint újra feleletválasztós kérdés következik
-      - ! egy vagy kettő torony ledöntéséért nem jár pont
-      - ! ha mindhárom torony ledőlt, a védő játékos minden pontja és területe a támadó játékoshoz kerül, számára vége a játéknak
+      - ha a támadó játékos ezt támadja és nyer egy várat támadó körben, ledől egy torony, valamint újra feleletválasztós kérdés következik
+      - egy vagy kettő torony ledöntéséért nem jár pont
+      - ha mindhárom torony ledőlt, a védő játékos minden pontja és területe a támadó játékoshoz kerül, számára vége a játéknak
 2. TERJESZKEDÉS
   - feleletválasztós kérdések
   - egy kör menete
