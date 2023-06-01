@@ -2,13 +2,19 @@
 A Honfoglaló Legacy egy webes implementációja a Honfoglaló játéknak.\
 A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy)
 
+## Játék létrehozása, folytatása
+- a főmenüben a `Játék` gombra kattintva a megkezdett játékok listáját láthatjuk
+- a megkezdett játékok listája alatti részben hozhatunk létre egy újabb játékot
+- egy korábban elindított játékot a `Folytatás` gombbal lehet folytatni
+- egy korábban elindított játékot a `Törlés` gombbal lehet törölni
+
 ## A játék
 
-### játék-felállás
-- kérdés-set kiválasztható az elején
-- honfoglaló mintájára Magyarország vármegyéit kell elfoglalni
-- 3 játékos
-### játék menete
+### A játék célja
+- a Honfoglaló mintájára Magyarország vármegyéit kell elfoglalni
+- 3 játékos játszik egymás ellen
+
+### A játék menete
 1. BÁZISTERÜLET SORSOLÁS (ez egy fázis)
   - minden játékos kiválasztja azt a vármegyét, ahonnan el szeretné kezdeni a játékot (ez a bázisvármegyéje)
     - a bázisvármegye értéke 1000 pont
@@ -37,7 +43,8 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
     - minden még aktív játékosnak végre kell hajtania támadást egy a területével szomszédos vármegye ellen
     - ha a támadó játékos nyer, megkapja a vármegyét
     - a képernyő alján van jelölve színekkel, hogy melyik játékos következik (ez ugyanaz, mint a terjeszkedés során, tehát: pzk zkp kpz pkz zpk kzp)
-### pontozás
+
+### Pontozás
 - a várak 1000 pontot érnek
   - egy torony ledöntése nem változtat a pontokon
   - a ledöntött torony értéke 1000 pont marad a várat elfoglaló játékos javára
@@ -45,10 +52,15 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
   - a FELOSZTÁS során szerzett vármegyék 300 pontot érnek
 - a HÁBORÚ során szerzett területek értéke 400 pont
 
-### nyertes
+### A játék nyertese
 - a játékot az nyeri, aki a legtöbb pontot szerzi, a második a második legtöbb pontot szerző játékos, a harmadik pedig, aki maradt
 
-### kérdések
+## További információk
+
+### Kérdések
+- a jelenlegi implementációban nincsenek beépítve még kérdések
+  - a kérdéseket 
+  - csak az eredményt kell betáplálni a programnak
 - feleletválasztós
   - 1 helyes megoldás
   - 4 válaszlehetőség közül választanak a játékosok egyet-egyet (függetlenül egymástól)
@@ -58,16 +70,8 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
   - a játékosok egy-egy számot tippelnek
   - a választól való távolság alapján vannak sorrendbe állítva a játékosok
   - ha ugyanolyan távol vannak, akkor a gyorsaság is számít
-- beállítható időlimit
-### kérdés-set-ek
-  - kérdéseket tartalmaznak
-  - exportálható JSON-ba, mint kérdés-tömb
 
-### játék mentése
-  - in-memory + localstorage
+### A játékállások tárolása
+  - minden lépés után a böngésző memóriáában van mentve a játékállás
+    - ez azt jelenti, hogy ha a böngésző adatai tölődnek, akkor a megkezdett játékok is törlődnek
 
-## A kérdésszerkesztő
-- a főmenüből érhető el
-- itt lehet felvenni kérdéseket, amiket játék közben fog használni a program
-- mindkét kérdéstípus létrehozható
-- feleletválasztós kérdésnél zöld jelölőnégyzet jelöli a helyes megoldást, piros négyzetre kattintva áthelyezhető
