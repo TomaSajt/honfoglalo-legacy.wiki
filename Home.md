@@ -59,7 +59,7 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
 
 ### Kérdések
 - a jelenlegi implementációban nincsenek beépítve még kérdések
-  - a kérdéseket 
+  - a kérdések eredményét élőben tartott vetélkedő során ajánljuk eldönteni
   - csak az eredményt kell betáplálni a programnak
 - feleletválasztós
   - 1 helyes megoldás
