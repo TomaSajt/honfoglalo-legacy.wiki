@@ -12,10 +12,10 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
 
 ### A játék célja
 - a Honfoglaló mintájára Magyarország vármegyéit kell elfoglalni
-- 3 játékos játszik egymás ellen
 
 ### A játék menete
-1. BÁZISTERÜLET SORSOLÁS (ez egy fázis)
+- 3 játékos játszik egymás ellen (piros, zöld és kék)
+#### 1. fázis - BÁZISTERÜLET SORSOLÁS
   - minden játékos kiválasztja azt a vármegyét, ahonnan el szeretné kezdeni a játékot (ez a bázisvármegyéje)
     - a bázisvármegye értéke 1000 pont
     - a bázisvármegyén egy vár található, ennek 3 tornya van, ez három életet jelent
@@ -23,7 +23,7 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
       - ha a támadó játékos ezt támadja és nyer egy várat támadó körben, ledől egy torony, valamint újra feleletválasztós kérdés következik
       - egy vagy kettő torony ledöntéséért nem jár pont
       - ha mindhárom torony ledőlt, a védő játékos minden pontja és területe a támadó játékoshoz kerül, számára vége a játéknak
-2. TERJESZKEDÉS
+#### 2. fázis - TERJESZKEDÉS
   - feleletválasztós kérdések
   - egy kör menete
     - minden játékos kiválaszt egy a területeivel szomszédos vármegyét
@@ -31,14 +31,14 @@ A forráskód megtalálható [itt](https://github.com/TomaSajt/honfoglalo-legacy
     - a képernyő alján van jelölve színekkel, hogy melyik játékos következik
   - hat kör van ebből maximum, a sorrend: pzk zkp kpz pkz zpk kzp
   - ha az ötödik kör befejezése után nem marad legalább három szabad vármegye, akkor a hatodik kör kimarad
-3. FELOSZTÁS
+#### 3. fázis - FELOSZTÁS
   - tippelős kérdések
   - (ha van még szabad vármegye) egy kör menete
     - a kérdés nyertese elfoglalhat egy, az eddig elfoglalt területekkel szomszédos megyét
     - ha esetleg foglaláskor nincs szomszédos szabad vármegye, akkor tetszőleges szabad megye foglalható
     - következő kör kezdődik, amíg el nem fogy a szabad vármegye
     - maximum 16 kör, átlagosan 2-6
-4. HÁBORÚ
+#### 4. fázis - HÁBORÚ
   - egy kör menete
     - minden még aktív játékosnak végre kell hajtania támadást egy a területével szomszédos vármegye ellen
     - ha a támadó játékos nyer, megkapja a vármegyét
